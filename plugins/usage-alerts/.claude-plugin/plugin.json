@@ -1,0 +1,16 @@
+{
+  "name": "usage-alerts",
+  "version": "0.2.1",
+  "description": "macOS notifications when the 5h / 7d rate-limit windows cross thresholds",
+  "author": {
+    "name": "BenjaSantii",
+    "url": "https://github.com/BenjaSantii"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "claude-code",
+    "mod",
+    "notifications",
+    "macos"
+  ]
+}

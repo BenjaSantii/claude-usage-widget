@@ -1,0 +1,7 @@
+{
+  "teamId": "TU_TEAM_ID",
+  "accounts": [
+    { "profile": "claude", "name": "Personal" },
+    { "profile": "claude-work", "name": "Trabajo" }
+  ]
+}

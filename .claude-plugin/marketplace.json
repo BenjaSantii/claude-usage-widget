@@ -1,0 +1,13 @@
+{
+  "name": "claude-usage-widget",
+  "owner": {
+    "name": "BenjaSantii"
+  },
+  "plugins": [
+    {
+      "name": "usage-alerts",
+      "source": "./plugins/usage-alerts",
+      "description": "Claude Code mod: saves each profile's 5h / 7d limits for the widget and notifies at 50/80/95%."
+    }
+  ]
+}
